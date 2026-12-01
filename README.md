@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/TINDA_POS-v5.3.2-059669?style=for-the-badge&labelColor=065f46" alt="Version">
+<img src="https://img.shields.io/badge/TINDA_POS-v5.3.3-059669?style=for-the-badge&labelColor=065f46" alt="Version">
 <img src="https://img.shields.io/badge/Platform-Windows_10%2F11_%7C_Linux-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform">
 <img src="https://img.shields.io/badge/Engine-100%25_Offline--First-6366f1?style=for-the-badge" alt="Offline">
 <img src="https://img.shields.io/badge/Tests-100%25_Passing-10b981?style=for-the-badge" alt="Tests">
@@ -18,32 +18,37 @@
 
 <br />
 
-[![Download Setup](https://img.shields.io/badge/⬇️_Download_Setup-v5.3.2_NSIS_(~111.6MB)-059669?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/TindaPOS-Setup-5.3.2.exe)
-[![Download Portable](https://img.shields.io/badge/📦_Download_Portable-v5.3.2_Standalone_(~110.7MB)-0284c7?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/TindaPOS-Portable-5.3.2.exe)
-[![Download AppImage](https://img.shields.io/badge/🐧_Download_Linux-v5.3.2_AppImage_(~134.4MB)-10b981?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/TindaPOS-5.3.2.AppImage)
+[![Download Setup](https://img.shields.io/badge/⬇️_Download_Setup-v5.3.3_NSIS_(~111.6MB)-059669?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Setup-5.3.3.exe)
+[![Download Portable](https://img.shields.io/badge/📦_Download_Portable-v5.3.3_Standalone_(~110.7MB)-0284c7?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Portable-5.3.3.exe)
+[![Download AppImage](https://img.shields.io/badge/🐧_Download_Linux-v5.3.3_AppImage_(~134.4MB)-10b981?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-5.3.3.AppImage)
+[![Cloud Dashboard](https://img.shields.io/badge/🌐_Cloud_Owner_Dashboard-Live_Web-7c3aed?style=for-the-badge)](https://tinda-owner-dashboard.pages.dev/)
 
 <br />
 
-[📦 Official Releases](https://github.com/Yazerukun/TINDA-POS/releases)&nbsp;&nbsp;·&nbsp;&nbsp;[🐛 Report Issue](https://github.com/Yazerukun/TINDA-POS/issues)
+[📖 Cashier Guide](./docs/CASHIER-QUICK-GUIDE.md)&nbsp;&nbsp;·&nbsp;&nbsp;[📚 User Handbook](./docs/USER-MANUAL.md)&nbsp;&nbsp;·&nbsp;&nbsp;[🏗️ Architecture](./docs/MASTER-SYSTEM-ARCHITECTURE.md)&nbsp;&nbsp;·&nbsp;&nbsp;[🛠️ Tooling](./tools/README.md)&nbsp;&nbsp;·&nbsp;&nbsp;[🐛 Report Issue](https://github.com/Yazerukun/TINDA-POS/issues)
 
 </div>
 
 ---
 
-## ⚡ Quick Download & Release Assets (v5.3.2 Full Windows & Linux Release)
+## ⚡ Quick Download & Release Assets (v5.3.3 Full Windows & Linux Release)
 
 | Asset | Size | Type | Description |
 |---|---|---|---|
-| [**TindaPOS-Setup-5.3.2.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/TindaPOS-Setup-5.3.2.exe) | `~111.6 MB` | **Windows Setup Installer (NSIS)** | Full Windows installer with desktop shortcut, Start Menu entry, pre-update backup, and 3s silent auto-restart. |
-| [**TindaPOS-Portable-5.3.2.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/TindaPOS-Portable-5.3.2.exe) | `~110.7 MB` | **Standalone Portable** | Zero-installation executable. Plug into any USB flash drive and run instantly. |
-| [**TindaPOS-5.3.2.AppImage**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/TindaPOS-5.3.2.AppImage) | `~134.4 MB` | **Linux 64-bit AppImage** | Native standalone executable for Arch Linux, Ubuntu, Debian, Fedora, and Linux Mint. |
-| [**latest.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/latest.yml) | `0.3 KB` | **Windows Updater Manifest** | Electronic update verification signature for Windows auto-updater pipelines. |
-| [**latest-linux.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/latest-linux.yml) | `0.3 KB` | **Linux Updater Manifest** | Electronic update verification signature for Linux auto-updater pipelines. |
-| [**SHA256SUMS-v5.3.2.txt**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.2/SHA256SUMS-v5.3.2.txt) | `0.5 KB` | **Integrity Checksums** | Official cryptographic SHA-256 signatures for binary verification. |
+| [**TindaPOS-Setup-5.3.3.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Setup-5.3.3.exe) | `~111.6 MB` | **Windows Setup Installer (NSIS)** | Full Windows installer with desktop shortcut, Start Menu entry, pre-update backup, and 3s silent auto-restart. |
+| [**TindaPOS-Portable-5.3.3.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Portable-5.3.3.exe) | `~110.7 MB` | **Standalone Portable** | Zero-installation executable. Plug into any USB flash drive and run instantly. |
+| [**TindaPOS-5.3.3.AppImage**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-5.3.3.AppImage) | `~134.4 MB` | **Linux 64-bit AppImage** | Native standalone executable for Arch Linux, Ubuntu, Debian, Fedora, and Linux Mint. |
+| [**latest.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/latest.yml) | `0.3 KB` | **Windows Updater Manifest** | Electronic update verification signature for Windows auto-updater pipelines. |
+| [**latest-linux.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/latest-linux.yml) | `0.3 KB` | **Linux Updater Manifest** | Electronic update verification signature for Linux auto-updater pipelines. |
+| [**SHA256SUMS-v5.3.3.txt**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/SHA256SUMS-v5.3.3.txt) | `0.5 KB` | **Integrity Checksums** | Official cryptographic SHA-256 signatures for binary verification. |
 
 ---
 
-## 🌟 What's New in v5.3.2: Unified E-Wallet, MariBank & Bills Reconciliation in Z-Reading
+## 🌟 What's New in v5.3.3: One-Time LAN Pairing & Zero-Trust Auto-Reconnect
+- 🔐 **One-Time 6-Digit PIN · Zero Daily Morning PIN**: Pair your Cashier 2 (Satellite) PC once using the 6-digit PIN. Master PC issues a 256-bit cryptographic terminal key and saves only its irreversible `SHA-256` hash in `lan_trusted_terminals`, so shutting down both PCs every night now auto-reconnects seamlessly every morning without asking for a new PIN.
+- 🛡️ **Anti-Brute-Force Lockout & Instant Revoke Controls**: Enforces constant-time PIN checks and automatic 60s per-IP lockout (`HTTP 429`) after 5 failed PIN guesses. Master owners can click **Revoke** on any terminal under **Settings → Multi-PC Network → Trusted Terminals** to disconnect it immediately, while Satellite terminals feature 1-click **Reconnect** and **Unpair / Reset** controls.
+
+### Prior Release: v5.3.2: Unified E-Wallet, MariBank & Bills Reconciliation in Z-Reading
 - 🔗 **100% Coincide Between Z-Reading & E-Wallet Audit Sheet**: All GCash, Maya, MariBank Cash In / Cash Out and Bills & E-Load transactions now flow automatically into **X-Reading, Z-Reading, Cash Count, Dashboard Cash on Hand, and Store Telemetry** — eliminating false cashier shortages on Cash Out.
 - 🛡️ **Principal-Only & Anti-Double-Counting Protection**: Cash Out defaults to exact Principal withdrawal (`−₱100` on `₱100` Cash Out + `₱5` fee when tubo is separate or paid in-wallet), guards `[POS Cart Item]` entries against drawer double-counting, prevents Audit Sheet double-summing, syncs Bills deletions to SQLite, and links Admin/Manager entries to the active cashier shift.
 - 🧾 **Transparent X/Z-Read Slip Breakdown & Built-In Guide**: Prints `E-Wallet In`, `E-Wallet Out`, and `E-Wallet Net` right inside Cash Reconciliation, plus adds an in-app **📖 Cash Out & Z-Read Guide** modal, **Handbook Chapter 14**, and printable 1-page PDF cheat sheet.
@@ -447,6 +452,71 @@ Never lose a single sale to internet disconnects. All inventory items, customer 
 
 ---
 
+## ☁️ Dual-Cloud High Availability & Supabase Failover Setup
+
+To guarantee 100% continuous uptime and eliminate Single Points of Failure (SPOF) when internet providers in the Philippines encounter latency or Cloudflare edge maintenance, TINDA POS features a **Dual-Cloud Autonomous Failover Architecture**:
+
+- **Primary Cloud Gateway**: Cloudflare Workers + Cloudflare D1 Edge Database (`https://tinda-sync.yomikaze-md.workers.dev`)
+- **Secondary Cloud Gateway (Auto-Failover)**: Supabase Managed PostgreSQL Engine (`https://qeruenpmscoxwycniklr.supabase.co`)
+
+### 📋 How to Use `SUPABASE_SCHEMA.txt`
+
+The full PostgreSQL DDL schema with Row Level Security (RLS) policies and performance indexes is provided in [`SUPABASE_SCHEMA.txt`](./SUPABASE_SCHEMA.txt).
+
+#### Step-by-Step Instructions:
+1. **Open Supabase Project Dashboard**: Navigate to [https://supabase.com/dashboard/project/qeruenpmscoxwycniklr](https://supabase.com/dashboard/project/qeruenpmscoxwycniklr).
+2. **Access SQL Editor**: Click on the **SQL Editor** tab on the left-hand navigation sidebar (or press `Ctrl + /` and type "SQL").
+3. **Load Schema File**:
+   - Open [`SUPABASE_SCHEMA.txt`](./SUPABASE_SCHEMA.txt) from the project root.
+   - Copy the entire SQL content and paste it into a new query window in the Supabase SQL Editor.
+4. **Execute**: Click the **Run** button (or press `Ctrl + Enter`).
+5. **Verify Tables**: Ensure the following 11 core tables and their corresponding indexes are created:
+   - `public.owner_users` — Store owner accounts and authentication credentials.
+   - `public.stores` — Physical store terminals, branch names, and secure sync key hashes.
+   - `public.sales` — Completed sales transactions with integer-centavo (`_c`) precision.
+   - `public.sale_items` — Itemized line items per transaction with weighable decimal support.
+   - `public.stock_movements` — Atomic inventory audit trail (Sales, Restocks, Adjustments, Refunds).
+   - `public.shift_snapshots` — Cashier shift summaries and end-of-day Z-Read cash totals.
+   - `public.owner_sessions` — Persistent owner login session tokens.
+   - `public.system_telemetry` — Live store health score and autonomous bug radar telemetry.
+6. **Automatic Desktop & Dashboard Failover**: If the primary Cloudflare Worker endpoint fails or exceeds response time (>3 seconds), the POS terminal and Cloud Owner Dashboard seamlessly route traffic to Supabase REST endpoints without user intervention.
+
+---
+
+## 🗂️ Repository Directory Structure
+
+```text
+TINDA-POS-Desktop/
+├── .agents/                   # Autonomous multi-agent coordination, memory, and skills
+│   └── skills/                # 9 Elite Specialist Subagents & audited stack skills
+├── docs/                      # Comprehensive technical documentation & guides
+│   ├── README.md              # Documentation sitemap and navigation portal
+│   ├── CASHIER-QUICK-GUIDE.md # 1-page operational cheat sheet for cashiers
+│   ├── USER-MANUAL.md         # Full 13-chapter store operations handbook
+│   ├── MASTER-SYSTEM-ARCHITECTURE.md # Main process, SQLite, and IPC design
+│   ├── MULTI_PC_AND_VPS_GUIDE.md     # Multi-terminal LAN & VPS clustering
+│   ├── RELEASE-WORKFLOW.md    # Multi-stage release quality gate specification
+│   ├── RELEASE-STATE.md       # Active release stage state machine
+│   └── releases/              # Historical release notes archive (v1.0.50 – v1.0.79)
+├── source/                    # Core Electron + React 19 + TypeScript application
+│   ├── README.md              # Source code architecture and developer guide
+│   ├── package.json           # Dependencies, scripts, and version tracking
+│   ├── electron-builder.yml   # Windows NSIS & Portable packaging specification
+│   └── src/
+│       ├── main/              # Node.js process: SQLite database, migrations, services
+│       ├── preload/           # ContextBridge secure IPC interface (window.api)
+│       ├── renderer/          # React 19 UI: Cupertino modals, pages, Zustand stores
+│       └── shared/            # Cross-process shared types, contracts, and utilities
+└── tools/                     # Packaging, patch bundling, and release automation
+    ├── README.md              # Tooling catalog and execution reference
+    ├── check_master_invariants.mjs # Pre-flight release verification gate
+    ├── bundle_patch.mjs       # Live hot-patch zip packager
+    ├── publish_patch.mjs      # Rapid in-app patch publisher
+    └── publish_v214.mjs       # Full Windows release publisher
+```
+
+---
+
 ## ⌨️ Cashier High-Speed Keyboard Shortcuts
 
 | Shortcut | Action | Description |
@@ -471,6 +541,40 @@ Never lose a single sale to internet disconnects. All inventory items, customer 
 | **Barcode Scanners (1D/2D)**| Honeywell 1900, Netum C750, Eyoyo Wireless, Standard USB HID Guns | ✅ Verified (Instant 1st-Pass Scan) |
 | **Cash Drawers** | Standard RJ11 (12V / 24V) triggered via receipt printer port | ✅ Verified (`kickCashDrawer()`) |
 | **Companion Phone Scanner**| iPhone iOS 15+, Android 10+ (Built-in Camera / WebRTC) | ✅ Verified (Zero App Install) |
+
+---
+
+## 💻 Developer Quickstart
+
+### Prerequisites
+- **Node.js**: v20.x or v22.x or v24.x
+- **Package Manager**: npm or pnpm
+- **Operating System**: Windows 10/11 (Native) or Linux / macOS
+
+### Installation & Development
+```bash
+# 1. Clone repository
+git clone https://github.com/Yazerukun/TINDA-POS-Source.git
+cd TINDA-POS-Desktop/source
+
+# 2. Install dependencies
+npm install
+
+# 3. Start local development server with Hot Module Reloading
+npm run dev
+
+# 4. Run TypeScript typecheck (Zero errors required)
+npm run typecheck
+
+# 5. Execute full unit test suite (506 tests)
+npm test
+
+# 6. Build production Windows executables
+npm run build:win
+
+# 7. Publish instant live patch (<1 MB)
+npm run publish:patch
+```
 
 ---
 
