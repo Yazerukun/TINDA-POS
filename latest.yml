@@ -1,0 +1,8 @@
+version: 5.3.3
+files:
+  - url: TindaPOS-Setup-5.3.3.exe
+    sha512: PB7868wEmWrx4DlKaMwEy0qu4qNWCiA34tPBjlGOTvTAfuGu6NQIkBmnQeM8Y2zSWec2bLoCsAho0+DsPspvew==
+    size: 119626903
+path: TindaPOS-Setup-5.3.3.exe
+sha512: PB7868wEmWrx4DlKaMwEy0qu4qNWCiA34tPBjlGOTvTAfuGu6NQIkBmnQeM8Y2zSWec2bLoCsAho0+DsPspvew==
+releaseDate: '2026-12-01T04:25:48.498Z'
