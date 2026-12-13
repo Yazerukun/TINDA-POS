@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/TINDA_POS-v5.3.3-059669?style=for-the-badge&labelColor=065f46" alt="Version">
+<img src="https://img.shields.io/badge/TINDA_POS-v5.3.11-059669?style=for-the-badge&labelColor=065f46" alt="Version">
 <img src="https://img.shields.io/badge/Platform-Windows_10%2F11_%7C_Linux-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform">
 <img src="https://img.shields.io/badge/Engine-100%25_Offline--First-6366f1?style=for-the-badge" alt="Offline">
 <img src="https://img.shields.io/badge/Tests-100%25_Passing-10b981?style=for-the-badge" alt="Tests">
@@ -18,9 +18,8 @@
 
 <br />
 
-[![Download Setup](https://img.shields.io/badge/⬇️_Download_Setup-v5.3.3_NSIS_(~111.6MB)-059669?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Setup-5.3.3.exe)
-[![Download Portable](https://img.shields.io/badge/📦_Download_Portable-v5.3.3_Standalone_(~110.7MB)-0284c7?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Portable-5.3.3.exe)
-[![Download AppImage](https://img.shields.io/badge/🐧_Download_Linux-v5.3.3_AppImage_(~134.4MB)-10b981?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-5.3.3.AppImage)
+[![Download Setup](https://img.shields.io/badge/⬇️_Download_Setup-v5.3.11_NSIS_(~116.1MB)-059669?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.11/TindaPOS-Setup-5.3.11.exe)
+[![Download Portable](https://img.shields.io/badge/📦_Download_Portable-v5.3.11_Standalone_(~115.2MB)-0284c7?style=for-the-badge)](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.11/TindaPOS-Portable-5.3.11.exe)
 [![Cloud Dashboard](https://img.shields.io/badge/🌐_Cloud_Owner_Dashboard-Live_Web-7c3aed?style=for-the-badge)](https://tinda-owner-dashboard.pages.dev/)
 
 <br />
@@ -31,20 +30,70 @@
 
 ---
 
-## ⚡ Quick Download & Release Assets (v5.3.3 Full Windows & Linux Release)
+## ⚡ Quick Download & Release Assets (v5.3.11 Full Windows Release)
 
 | Asset | Size | Type | Description |
 |---|---|---|---|
-| [**TindaPOS-Setup-5.3.3.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Setup-5.3.3.exe) | `~111.6 MB` | **Windows Setup Installer (NSIS)** | Full Windows installer with desktop shortcut, Start Menu entry, pre-update backup, and 3s silent auto-restart. |
-| [**TindaPOS-Portable-5.3.3.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-Portable-5.3.3.exe) | `~110.7 MB` | **Standalone Portable** | Zero-installation executable. Plug into any USB flash drive and run instantly. |
-| [**TindaPOS-5.3.3.AppImage**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/TindaPOS-5.3.3.AppImage) | `~134.4 MB` | **Linux 64-bit AppImage** | Native standalone executable for Arch Linux, Ubuntu, Debian, Fedora, and Linux Mint. |
-| [**latest.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/latest.yml) | `0.3 KB` | **Windows Updater Manifest** | Electronic update verification signature for Windows auto-updater pipelines. |
-| [**latest-linux.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/latest-linux.yml) | `0.3 KB` | **Linux Updater Manifest** | Electronic update verification signature for Linux auto-updater pipelines. |
-| [**SHA256SUMS-v5.3.3.txt**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.3/SHA256SUMS-v5.3.3.txt) | `0.5 KB` | **Integrity Checksums** | Official cryptographic SHA-256 signatures for binary verification. |
+| [**TindaPOS-Setup-5.3.11.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.11/TindaPOS-Setup-5.3.11.exe) | `~116.1 MB` | **Windows Setup Installer (NSIS)** | Full Windows installer with desktop shortcut, Start Menu entry, pre-update backup, and 3s silent auto-restart. |
+| [**TindaPOS-Portable-5.3.11.exe**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.11/TindaPOS-Portable-5.3.11.exe) | `~115.2 MB` | **Standalone Portable** | Zero-installation executable. Plug into any USB flash drive and run instantly. |
+| [**latest.yml**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.11/latest.yml) | `0.3 KB` | **Windows Updater Manifest** | Electronic update verification signature for Windows auto-updater pipelines. |
+| [**SHA256SUMS-v5.3.11.txt**](https://github.com/Yazerukun/TINDA-POS/releases/download/v5.3.11/SHA256SUMS-v5.3.11.txt) | `0.4 KB` | **Integrity Checksums** | Official cryptographic SHA-256 signatures for binary verification. |
 
 ---
 
-## 🌟 What's New in v5.3.3: One-Time LAN Pairing & Zero-Trust Auto-Reconnect
+## 🌟 What's New in v5.3.11: Session Numbers Now Carry the Correct Local Date
+- 📅 **Session Number Matches the Day on the Wall**: The count session number was built from the UTC date, so any stock-take started before 8am Manila time was numbered with *yesterday's* date — a 7am December 15 count read `PHYSICAL-COUNT-2026-12-14-01`, and the daily counter rolled at 8am instead of midnight. It now uses the store's local calendar, so the number you write on the printed sheet is the number the app shows.
+- 🖨️ **Export Filename Uses the Local Clock**: The sheet filename carried a UTC timestamp next to a local-date session number, so the two disagreed before 8am. The suffix is now your local time.
+- 🧪 **Rehearsed Against the Real Shop Database**: New `countClientDb.rehearsal.test.ts` copies a live database into a temp folder and runs the entire path on the copy — migrate, start a session, export the XLSX, edit only the yellow Counted Qty column, preview, import, apply, revert. Against the VIP store's own file (22 products, 19 without barcodes so SKU matching carries them): preview rejected nothing, matched all 22 rows, applied 2 movements, and revert restored every product to its pre-count figure. Run it before any stock-take with `TINDA_REHEARSAL_DB` pointed at the database.
+- 🧾 **Release Publisher Reads the Right README**: The GitHub release title was falling back to "Official Release" because the publisher read `source/README.md` while the notes came from the repo README. Both now resolve from one candidate list, so the release title carries the feature headline.
+- 🧪 **Verified**: countSession suite 17/17 pass (new local-date regression test), full suite 709/709 across 112 files, typecheck 0 errors, packaged boot on a clean data directory creates the 43-table schema at migration 18 with `count_sessions` present.
+
+### Prior Release: v5.3.10: "Sync Now" Also Moves Rows You Already Counted
+- 🔄 **Counted Rows Sync Too**: Press **Sync now** and every row takes the live stock, including items that already have a count. An item counted at 36 that sold 2 now shows expected 34 and variance +2 — the same number Apply will post.
+- 👁️ **Drift Warning Stays for Everyone Else**: The automatic refresh still touches only the rows you have not counted, so the pre-apply warning can still name a counted item that moved. Nothing is hidden unless you press sync yourself.
+- 🧾 **Sheet and Apply Now Agree**: Before this release a counted row could show variance 0 on screen while Apply posted +2. Sync makes the sheet show what the stock write will do.
+- 🧪 **Verified**: countSession suite 16/16 pass (1 new test), typecheck 0 errors.
+
+### Prior Release: v5.3.9: The Physical Count Sheet Now Follows Live Stock By Itself
+- 🔄 **Expected Stock Updates Itself**: A sale during the count no longer leaves a stale number on the sheet. Item 36 sells 2, and the next time the count screen (or the phone page) loads, the expected column reads 34 — the same number the Inventory screen shows. No button needed. Every read of an open session pulls live stock into the rows that are not counted yet.
+- 🧾 **Exported Sheets Match the Screen**: The Excel and CSV count sheets are refreshed the same way before they are written, so a printed sheet does not carry session-start numbers.
+- 🔒 **Counted Rows Stay Honest**: An item you already counted keeps the stock the counter saw, so the variance is still `counted − live stock` and the drift warning still names it before apply.
+- 🖱️ **"Sync Now" Stays**: The old button is still there for a forced refresh, but you should rarely need it.
+- 🧪 **Verified**: countSession suite 15/15 pass (1 new auto-sync test), typecheck 0 errors.
+
+### Prior Release: v5.3.8: Stock That Moves While You Count Is Now Flagged Before Apply
+- 🔔 **Pre-Apply Drift Warning**: The Apply confirmation now lists every item whose live stock changed after the session started (a sale, a delivery, an adjustment), with the sheet number, the live number and any count you already entered. Apply compares your count with live stock, so this is the moment to catch a stale sheet number.
+- 🔄 **Sync Expected Stock**: One button copies live stock into the expected column for items not counted yet, so the screen shows 34 instead of the 36 from session start. Counted rows keep the number the counter saw, so the variance stays honest.
+- 🧮 **Honest Variance Math**: The variance still uses `counted − live stock`, and counted items that moved are named in the warning. A shop that counts 36 after selling 2 sees the warning before stock is written.
+- 🧪 **Verified**: countSession suite 14/14 pass (2 new drift tests), typecheck 0 errors.
+
+### Prior Release: v5.3.7: One Count Path, Search Box That Holds Focus, Honest Release Assets
+- 🎯 **Physical Count Is Now the Only Way a Count Touches Stock**: Removed the superseded one-shot count import (`products:exportCountSheet`, `products:previewCountSheet`, `products:importCountSheet` and the `COUNT_SHEET` branch of `exportCsv`). That older path wrote stock directly under a `PHYSICAL-COUNT-<date>` reference and could slip past the session model entirely, so a miscount had no session to revert. Every counted unit now belongs to a session you can audit and undo.
+- ⌨️ **Item Search No Longer Loses Focus**: Typing in the Physical Count item filter re-ran the modal's loader on every keystroke, flipped the screen into its loading state, and dropped the caret out of the search box. The live filter now lives in refs, so you can type "co" and keep typing "oke" instead of clicking back into the field.
+- 🧾 **Release Notes Stop Advertising Files That Were Never Built**: The release publisher hard-coded an AppImage row and a `latest-linux.yml` row on every Windows-only release, which is where the dead download links came from. The asset table is now generated from the files actually present in `builds/`.
+- 🧪 **Test Integrity**: The VIP key tamper assertion flipped the final base32 character of a signature — a padding-only position, so `A`→`B` decoded to the identical 64 signature bytes and the key still verified, failing at random. It now flips a character inside the signature body. The real-`.xlsx` round-trip test also gets a 60s budget because it loads `exceljs` lazily and touches disk.
+- ✅ **Verified**: full suite green, typecheck 0 errors, clean build.
+
+### Prior Release: v5.3.6: Physical Count Stability Fix — Apply/Revert No Longer Hang, Cancelled Sessions Reset, Phone Count Controls Restored
+- 🛠️ **Apply / Revert No Longer Hang**: Physical count apply and revert previously froze the app ("not responding") on larger stores. The heavy full-database JSON backup taken before apply is replaced with a fast file-copy snapshot, so apply/revert stay responsive.
+- 🔄 **Cancelled Sessions No Longer Block New Counts**: Cancelling a session now releases the slot and the modal shows the "Start a new count session" form instead of leaving you stuck on a closed session.
+- 📱 **Phone Count / Check Sheet Controls Restored**: The Phone count, Check sheet, and Import buttons now show correctly; the busy state resets on open/close so buttons are not left disabled after a failed or cancelled operation.
+- 🆕 **New Count Session Button**: When viewing a finished (applied/cancelled/reverted) session, a "New count session" button lets you start the next stock take without reloading.
+- 🧪 **Verified**: countSession suite 12/12 pass, typecheck 0 errors.
+
+### Prior Release: v5.3.5: Physical Count (Stock-Take) Sessions, Excel Count Sheet Round-Trip & Phone Counting
+- 📋 **Physical Count Sessions**: Create, open, cancel, and apply stock-take sessions from **Inventory → Physical Count**. Counts match by barcode (product + packaging unit) then SKU; blank `Counted Qty` means "not counted" (not zero); negative and duplicate rows are rejected.
+- 📊 **Excel/CSV Count Sheet Round-Trip**: Export a formatted `.xlsx` count sheet (text-format barcode cells, Instructions sheet) and re-import it with a preview dialog showing matched/unmatched rows before applying.
+- 📱 **Phone Counting**: Generate a QR link to count stock on a phone, with a local phone-server bridge integrated into the app.
+- 🔄 **Apply / Revert**: Applying a session adjusts stock and stores a revert snapshot; reverting restores the prior quantities. All sessions are persisted in migration `v18` (`physical_count_sessions`).
+- 🧪 **Verified**: 704/705 tests pass (1 environment-only failure), typecheck 0 errors, clean build.
+
+### Prior Release: v5.3.4: Item Exchange Accounting Fix, Zero-Lag Inventory & Clean X-Read Shift Guard
+- 🔄 **Accurate Item Exchange Financial Accounting & Self-Healing Backfill**: Same-price exchanges ("Change Item") no longer deduct the returned item's amount from Sales Dashboard, X-Read/Z-Read, Cash on Hand, Profit, or Live Sales Monitor (`diff: ₱0.00` keeps net sales intact; `+Abono` adds only the extra cash collected; `-Sukli` deducts only the cash difference returned). Migration `v17` (`item_exchanges_ledger`) automatically backfills and heals existing historical exchange transactions on first launch and displays replacement details cleanly inside **Transactions & Receipt**.
+- ⚡ **Zero-Lag Inventory Typing & Backspace**: Eliminated UI stalls when typing or pressing Backspace across large VIP catalogs by adding `useDeferredValue` search deferral, progressive 60-item Grid/List pagination (`Show More` / `Show All`), memoized inventory valuation stats, `250ms` debounced Price Reference matching in `ProductModal`, capped Restock/Withdraw select options, and batched SQLite multi-unit/batch hydration (`N+1` elimination in `searchProducts`).
+- 🛡️ **Zero-Noise X-Read / Z-Read Shift Guard**: Removed redundant `tab === 'Z'` duplicate X-Read invocation and added non-throwing `shifts:active` checking before loading mid-shift reports, preventing spurious `[reports:xRead Exception]` ErrorSentinel logs and Ambient Fault Pill popups when viewing Reports before opening or after closing a shift.
+
+### Prior Release: v5.3.3: One-Time LAN Pairing & Zero-Trust Auto-Reconnect
 - 🔐 **One-Time 6-Digit PIN · Zero Daily Morning PIN**: Pair your Cashier 2 (Satellite) PC once using the 6-digit PIN. Master PC issues a 256-bit cryptographic terminal key and saves only its irreversible `SHA-256` hash in `lan_trusted_terminals`, so shutting down both PCs every night now auto-reconnects seamlessly every morning without asking for a new PIN.
 - 🛡️ **Anti-Brute-Force Lockout & Instant Revoke Controls**: Enforces constant-time PIN checks and automatic 60s per-IP lockout (`HTTP 429`) after 5 failed PIN guesses. Master owners can click **Revoke** on any terminal under **Settings → Multi-PC Network → Trusted Terminals** to disconnect it immediately, while Satellite terminals feature 1-click **Reconnect** and **Unpair / Reset** controls.
 
